@@ -5,7 +5,7 @@ import { usePathname } from "next/navigation";
 import Image from "next/image";
 import Link from "next/link";
 
-import WaveTop from "@/app/components/waveTop";
+import WaveTop from "../../components/waveTop";
 
 import styles from "./posts.module.css";
 import { posts } from "../posts.js";

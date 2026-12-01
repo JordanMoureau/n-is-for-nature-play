@@ -5,6 +5,7 @@ import WaveTop from "../../components/waveTop";
 import WaveBottom from "../../components/waveBottom";
 import ContactForm from "../../components/contactForm";
 import Arrows from "../../components/arrows";
+import PurchaseButton from "@/app/components/purchaseButton";
 
 const siteUrl =
   process.env.NEXT_PUBLIC_SITE_URL || "https://nisfornatureplay.com";
@@ -143,9 +144,11 @@ export default function SevenSensesPage() {
               <span className={styles.fileType}>Instant PDF Download</span>
             </div>
 
-            <a href={purchaseUrl} className={styles.buyButton}>
-              Get the E-Book
-            </a>
+            <PurchaseButton
+              productId="nature-play-for-the-seven-senses"
+              href={purchaseUrl}
+              className={styles.buyButton}
+            />
           </div>
 
           <div className={styles.heroArt}>
@@ -354,9 +357,11 @@ export default function SevenSensesPage() {
             <div className={styles.purchaseBottom}>
               <strong>$22</strong>
 
-              <a href={purchaseUrl} className={styles.purchaseButton}>
-                Get the E-Book
-              </a>
+              <PurchaseButton
+                productId="nature-play-for-the-seven-senses"
+                href={purchaseUrl}
+                className={styles.buyButton}
+              />
             </div>
 
             <p className={styles.digitalNote}>

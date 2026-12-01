@@ -5,6 +5,7 @@ import WaveTop from "../../components/waveTop";
 import WaveBottom from "../../components/waveBottom";
 import ContactForm from "../../components/contactForm";
 import Arrows from "../../components/arrows";
+import PurchaseButton from "@/app/components/purchaseButton";
 
 const siteUrl =
   process.env.NEXT_PUBLIC_SITE_URL || "https://nisfornatureplay.com";
@@ -150,9 +151,13 @@ export default function SensoryMakeoverPage() {
               <span className={styles.fileType}>Digital Resource</span>
             </div>
 
-            <a href={purchaseUrl} className={styles.buyButton}>
-              Get the Sensory Makeover
-            </a>
+            <PurchaseButton
+              productId="sensory-space-makeover"
+              href={purchaseUrl}
+              className={styles.purchaseButton}
+            >
+              Get The Sensory Makeover
+            </PurchaseButton>
           </div>
 
           <div className={styles.heroArt}>
@@ -425,9 +430,13 @@ export default function SensoryMakeoverPage() {
             <div className={styles.purchaseBottom}>
               <strong>$37</strong>
 
-              <a href={purchaseUrl} className={styles.purchaseButton}>
-                Get the Sensory Makeover
-              </a>
+              <PurchaseButton
+                productId="sensory-space-makeover"
+                href={purchaseUrl}
+                className={styles.purchaseButton}
+              >
+                Get The Sensory Makeover
+              </PurchaseButton>
             </div>
 
             <p className={styles.digitalNote}>

@@ -126,4 +126,27 @@ export const posts = [
     image: "/kids-stick.jpeg",
     href: "/blog/posts/ladybug-bridges-and-other-magic/",
   },
+  {
+    title: "10 Sensory Garden Ideas for Kids That Invite Everyday Play",
+    excerpt:
+      "Explore 10 sensory garden ideas for kids, with practical ways to add texture, scent, movement, and quiet spaces to a backyard or preschool garden.",
+    image: "/garden-detail.jpg",
+    href: "/blog/posts/sensory-garden-ideas-for-kids/",
+  },
+
+  {
+    title: "Outdoor Classroom Design for Early Childhood: Where to Start",
+    excerpt:
+      "Plan an outdoor classroom for early childhood with spaces for movement, discovery, gathering, and quiet play, plus practical layout considerations.",
+    image: "/watercolor-two.png",
+    href: "/blog/posts/outdoor-classroom-design-early-childhood/",
+  },
+
+  {
+    title: "12 Easy Outdoor Activities for Toddlers With Simple Materials",
+    excerpt:
+      "Try 12 easy outdoor activities for toddlers using water, shadows, movement, and everyday materials, with simple ways to adapt play to your child.",
+    image: "/kids-leaf.jpeg",
+    href: "/blog/posts/outdoor-activities-for-toddlers/",
+  },
 ];
