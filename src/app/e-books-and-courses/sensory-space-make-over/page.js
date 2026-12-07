@@ -427,8 +427,7 @@ export default function SensoryMakeoverPage() {
               <strong>$37</strong>
 
               <PurchaseButton
-                productId="sensory-space-makeover"
-                href={purchaseUrl}
+                productId="sensory-space-make-over"
                 className={styles.purchaseButton}
               >
                 Get The Sensory Makeover
