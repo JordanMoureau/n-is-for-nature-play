@@ -4,7 +4,7 @@ import styles from "./sensoryMakeover.module.css";
 import WaveTop from "../../components/waveTop";
 import WaveBottom from "../../components/waveBottom";
 import ContactForm from "../../components/contactForm";
-import PurchaseButton from "../../../components/purchaseButton";
+import PurchaseButton from "../../components/purchaseButton";
 
 const siteUrl =
   process.env.NEXT_PUBLIC_SITE_URL || "https://nisfornatureplay.com";
