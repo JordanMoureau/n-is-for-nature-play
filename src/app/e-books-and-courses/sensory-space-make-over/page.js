@@ -4,15 +4,12 @@ import styles from "./sensoryMakeover.module.css";
 import WaveTop from "../../components/waveTop";
 import WaveBottom from "../../components/waveBottom";
 import ContactForm from "../../components/contactForm";
-import Arrows from "../../components/arrows";
-import PurchaseButton from "@/app/components/purchaseButton";
+import PurchaseButton from "../../../components/purchaseButton";
 
 const siteUrl =
   process.env.NEXT_PUBLIC_SITE_URL || "https://nisfornatureplay.com";
 
 const pageUrl = `${siteUrl}/e-books-and-courses/sensory-space-make-over`;
-
-const purchaseUrl = "https://nisfornatureplay.com/e-books-and-courses";
 
 export const metadata = {
   title: "Sensory Space Makeover | Digital Resource",
@@ -153,7 +150,6 @@ export default function SensoryMakeoverPage() {
 
             <PurchaseButton
               productId="sensory-space-makeover"
-              href={purchaseUrl}
               className={styles.purchaseButton}
             >
               Get The Sensory Makeover

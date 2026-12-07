@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { getProduct } from "@/lib/products";
+import { getProduct } from "../../../lib/products";
 
 export async function POST(request) {
   let body;

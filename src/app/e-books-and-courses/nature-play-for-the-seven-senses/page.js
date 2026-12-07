@@ -4,8 +4,7 @@ import styles from "./sevenSenses.module.css";
 import WaveTop from "../../components/waveTop";
 import WaveBottom from "../../components/waveBottom";
 import ContactForm from "../../components/contactForm";
-import Arrows from "../../components/arrows";
-import PurchaseButton from "@/app/components/purchaseButton";
+import PurchaseButton from "../../components/purchaseButton";
 
 const siteUrl =
   process.env.NEXT_PUBLIC_SITE_URL || "https://nisfornatureplay.com";
