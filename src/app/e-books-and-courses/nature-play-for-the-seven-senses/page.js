@@ -11,8 +11,6 @@ const siteUrl =
 
 const pageUrl = `${siteUrl}/e-books-and-courses/nature-play-for-the-seven-senses`;
 
-const purchaseUrl = "https://nisfornatureplay.com/e-books-and-courses";
-
 export const metadata = {
   title: "Nature Play for the 7 Senses | E-Book",
 
@@ -71,7 +69,6 @@ const jsonLd = {
         price: "22.00",
         priceCurrency: "USD",
         availability: "https://schema.org/InStock",
-        url: purchaseUrl,
       },
     },
 
@@ -145,7 +142,6 @@ export default function SevenSensesPage() {
 
             <PurchaseButton
               productId="nature-play-for-the-seven-senses"
-              href={purchaseUrl}
               className={styles.buyButton}
             />
           </div>
@@ -358,7 +354,6 @@ export default function SevenSensesPage() {
 
               <PurchaseButton
                 productId="nature-play-for-the-seven-senses"
-                href={purchaseUrl}
                 className={styles.buyButton}
               />
             </div>

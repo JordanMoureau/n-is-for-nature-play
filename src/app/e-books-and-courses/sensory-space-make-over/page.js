@@ -69,7 +69,6 @@ const jsonLd = {
         price: "37.00",
         priceCurrency: "USD",
         availability: "https://schema.org/InStock",
-        url: purchaseUrl,
       },
     },
 
