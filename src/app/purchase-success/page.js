@@ -1,29 +1,64 @@
 import Link from "next/link";
+import DownloadButton from "./DownloadButton";
+import { verifyPurchase } from "./verify";
+import styles from "./purchase.module.css";
 
 export const metadata = {
   title: "Your Purchase | N Is for Nature Play",
-  robots: {
-    index: false,
-    follow: false,
-  },
+  robots: { index: false, follow: false },
+  referrer: "no-referrer",
 };
 
-export default function PurchaseSuccessPage() {
-  // TODO: Read session_id from searchParams.
-  // TODO: Retrieve the session from Stripe on the server.
-  // TODO: Verify payment status and identify the purchased product.
-  // TODO: Show confirmation and the protected download link.
+const messages = {
+  ready: [
+    "Your PDF is ready",
+    "Your download should start automatically. If it doesn’t, use the button below.",
+  ],
+  pending: [
+    "Waiting for payment confirmation",
+    "Refresh this page in a moment. Please don’t pay again.",
+  ],
+  invalid: [
+    "We couldn’t verify this link",
+    "Check that you opened the full link from checkout. If you’ve already paid, contact Jena for help.",
+  ],
+  other: [
+    "Thank you for your purchase",
+    "Your payment went through. Please contact Jena for help accessing your purchase.",
+  ],
+  unavailable: [
+    "We couldn’t check your order",
+    "Refresh this page in a moment. If you’ve already paid, please don’t pay again.",
+  ],
+};
+
+export default async function PurchaseSuccessPage({ searchParams }) {
+  const { session_id: id } = await searchParams;
+
+  const result = await verifyPurchase(id);
+
+  console.log("Purchase verification:", result);
+
+  const { state, product } = result;
+
+  const [title, message] = messages[state] ?? messages.unavailable;
 
   return (
-    <main>
-      <section>
-        <h1>Your E-Book Purchase</h1>
+    <main className={styles.page}>
+      <section className={styles.card} aria-labelledby="purchase-title">
+        <p className={styles.brand}>N Is for Nature Play</p>
 
-        <p>Purchase confirmation and downloads are not available here yet.</p>
+        <h1 id="purchase-title">{title}</h1>
 
-        <p>If you need help with an order, please contact us.</p>
+        {state === "ready" && <h2>{product.title}</h2>}
 
-        <Link href="/contact-us">Contact Jena</Link>
+        <p>{message}</p>
+
+        {state === "ready" && <DownloadButton sessionId={id} />}
+
+        <footer>
+          Need help? <Link href="/contact-us">Contact Jena</Link>
+        </footer>
       </section>
     </main>
   );

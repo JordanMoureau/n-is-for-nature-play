@@ -143,12 +143,12 @@ export default function SensoryMakeoverPage() {
             </p>
 
             <div className={styles.priceRow}>
-              <span className={styles.price}>$37</span>
+              <span className={styles.price}>$147</span>
               <span className={styles.fileType}>Digital Resource</span>
             </div>
 
             <PurchaseButton
-              productId="sensory-space-makeover"
+              productId="sensory-space-make-over"
               className={styles.purchaseButton}
             >
               Get The Sensory Makeover

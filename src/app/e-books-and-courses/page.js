@@ -86,7 +86,7 @@ const ebooks = [
   {
     icon: "/icon-pot.png",
     title: "Sensory Space Makeover",
-    price: "$37",
+    price: "$147",
     text: "Learn to see your home through your child's sensory lens and make practical changes that support more calm, regulation, connection, and everyday ease.",
     link: "/e-books-and-courses/sensory-space-make-over",
     buttonText: "Explore the Resource",

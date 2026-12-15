@@ -1,0 +1,54 @@
+.page {
+  display: grid;
+  place-items: center;
+  min-height: 75vh;
+  padding: 4rem 1rem;
+  color: var(--purple);
+  background: #f6f5ec;
+}
+.card {
+  box-sizing: border-box;
+  width: min(100%, 38rem);
+  padding: clamp(1.4rem, 5vw, 4rem);
+  text-align: center;
+  background: #fffefa;
+  border: 1px solid #dce2d4;
+  border-radius: 1.5rem;
+  line-height: 1.6;
+}
+.card .brand {
+  font: bold 0.78rem/1.5 system-ui, sans-serif;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--purple);
+}
+.card h1 {
+  font: 500 clamp(2rem, 5vw, 3rem) / 1.1 Georgia, serif;
+  margin: 1.4rem 0;
+}
+.card h2 {
+  font-size: 4rem;
+  line-height: 1;
+  margin-bottom: 1rem;
+}
+.card .download {
+  display: inline-block;
+  margin-top: 1.5rem;
+  padding: 0.9rem 1.6rem;
+  background: var(--purple);
+  border-radius: 2rem;
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+}
+.card .download:hover {
+  background: var(--lavender);
+}
+.card footer {
+  margin-top: 2rem;
+  font-size: 0.95rem;
+}
+.card footer a {
+  color: inherit;
+  text-decoration: underline;
+}

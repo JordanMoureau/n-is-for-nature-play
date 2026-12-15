@@ -1,5 +1,31 @@
 export const posts = [
   {
+    title:
+      "How to Create a Backyard Nature Play Area Your Kids Will Actually Use",
+    excerpt:
+      "Learn how to create a backyard nature play area with thoughtful layouts, natural materials, and opportunities for children to dig, build, explore, imagine, and rest.",
+    image: "/watercolor-two.png",
+    href: "/blog/posts/backyard-nature-play-area/",
+  },
+
+  {
+    title:
+      "8 Forest School Activities for Preschoolers That Leave Room for Discovery",
+    excerpt:
+      "Explore eight forest school-inspired activities for preschoolers that encourage child-led discovery, nature-based learning, creativity, and meaningful outdoor experiences.",
+    image: "/watercolor-two.png",
+    href: "/blog/posts/forest-school-activities-preschoolers/",
+  },
+
+  {
+    title:
+      "9 Screen-Free Backyard Activities for Kids That Don't Need a Big Setup",
+    excerpt:
+      "Discover nine simple screen-free backyard activities that encourage imagination, movement, exploration, and everyday nature play without elaborate materials or preparation.",
+    image: "/watercolor-two.png",
+    href: "/blog/posts/screen-free-backyard-activities-kids/",
+  },
+  {
     title: "Podcast Conversation with Ryann Watkin at Raising Wild Hearts",
     excerpt:
       "Jena joins Ryann Watkin for a conversation about the child-nature connection, sensory-based play, neurodiversity, and why outdoor experiences matter so deeply for developing children.",
