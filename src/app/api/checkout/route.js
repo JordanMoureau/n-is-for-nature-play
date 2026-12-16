@@ -20,6 +20,13 @@ export async function POST(request) {
     return NextResponse.json({ error: "Product not found." }, { status: 400 });
   }
 
+  console.log("Stripe configuration check:", {
+    hasSecretKey: !!process.env.STRIPE_SECRET_KEY,
+    hasSevenSenses: !!process.env.STRIPE_PRICE_SEVEN_SENSES,
+    hasSensorySpace: !!process.env.STRIPE_PRICE_SENSORY_SPACE,
+    hasProductPrice: !!product.stripePriceId,
+  });
+
   if (!product.stripePriceId) {
     console.error("Missing Stripe price for product:", body.productId);
     return NextResponse.json(
@@ -29,7 +36,8 @@ export async function POST(request) {
   }
 
   try {
-    const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000";
+    const siteUrl =
+      process.env.NEXT_PUBLIC_SITE_URL || "http://nisfornatureplay.com";
     const origin = new URL(siteUrl).origin;
 
     const session = await getStripe().checkout.sessions.create({
