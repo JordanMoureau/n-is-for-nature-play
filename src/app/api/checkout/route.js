@@ -29,6 +29,7 @@ export async function POST(request) {
 
   if (!product.stripePriceId) {
     console.error("Missing Stripe price for product:", body.productId);
+
     return NextResponse.json(
       { error: "Checkout is unavailable for this product." },
       { status: 500 }
@@ -37,7 +38,8 @@ export async function POST(request) {
 
   try {
     const siteUrl =
-      process.env.NEXT_PUBLIC_SITE_URL || "http://nisfornatureplay.com";
+      process.env.NEXT_PUBLIC_SITE_URL || "https://nisfornatureplay.com";
+
     const origin = new URL(siteUrl).origin;
 
     const session = await getStripe().checkout.sessions.create({
@@ -51,6 +53,17 @@ export async function POST(request) {
     return NextResponse.json({ url: session.url });
   } catch (error) {
     console.error("Stripe Checkout failed:", error.message);
+
+    console.error("Stripe error details:", {
+      type: error.type,
+      code: error.code,
+      statusCode: error.statusCode,
+      detailCode: error.detail?.code,
+      causeCode: error.detail?.cause?.code,
+      detailName: error.detail?.name,
+      requestId: error.requestId,
+    });
+
     return NextResponse.json(
       { error: "Unable to start checkout. Please try again." },
       { status: 502 }
